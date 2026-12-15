@@ -35,8 +35,6 @@ The project focuses on small residential properties, with particular attention t
   
 ## Methodology
 
-Methodology
-
 Part 1: Data Cleaning and Preparation
 - Cleaned and processed DSNY OATH sanitation violation records.
 - Identified properties with outstanding sanitation debt based on imposed penalties and remaining balances.
